@@ -30,3 +30,6 @@ The model is then trained for three epochs using a training loop. During each ep
 Finally, the program visualizes the training progress by plotting the loss values using Matplotlib. The graph shows how the training loss decreases across epochs, indicating that the model is learning and improving its predictions. This visualization helps in understanding the performance of the model during the training process.
 
 output :
+
+
+<img width="829" height="852" alt="Image" src="https://github.com/user-attachments/assets/c8b1e51a-a73d-4bcf-a0bf-607fb9be326a" />
